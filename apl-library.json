@@ -1,0 +1,20 @@
+{
+  "name": "hvplot",
+  "package": "hvplot",
+  "version": "1.0.0",
+  "title": "مكتبة hvplot — رسم بياني سريع للبيانات للغة APL",
+  "description": "رسم بياني سريع للبيانات. كلمات عربية للغة APL تلف حزمة hvplot.",
+  "entry": "hvplot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "hvplot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "hvplot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-hvplot"
+}
